@@ -19,3 +19,11 @@ Clone or fetch this repo and look up a content ID directly in `aggregator.json`,
 ## License
 
 AGPL-3.0. Fork it, self-host it, rebuild the aggregator yourself — that's the point of publishing it this way.
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
